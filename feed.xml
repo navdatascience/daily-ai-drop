@@ -11,6 +11,15 @@
     <itunes:image href="https://navdatascience.github.io/daily-ai-drop/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>The Daily AI Drop - Evening Edition, November 28, 2026</title>
+      <description>CrisperWhisper 2 runs speech recognition locally, Claude Code takes over video editing, Synthesia Syren makes business videos from one prompt, a seven-day plan to get serious about AI, ChatGPT hacks for 2027, and why Gemini Neon is a great model.</description>
+      <pubDate>Sat, 28 Nov 2026 23:04:53 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-da3bbfe8-818c-4546-bcd1-15e7f508b685.mp3" length="2364606" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-ai-drop-2026-11-28-pm</guid>
+      <itunes:duration>293</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>The Daily AI Drop - Morning Edition, November 28, 2026</title>
       <description>Tencent's Hy-MT3 translates 102 languages locally, Nate B. Jones on AI and the job you never wanted, and Aishwarya Srinivasan's picks from 2000+ hours of AI certifications.</description>
       <pubDate>Sat, 28 Nov 2026 11:03:12 +0000</pubDate>
@@ -899,15 +908,6 @@
       <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-a7c2b89f-0c74-4fc2-9597-8e16bb3895a8.mp3" length="3567781" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-ai-drop-2026-10-09-am</guid>
       <itunes:duration>445</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>The Daily AI Drop - Evening Edition, October 8, 2026</title>
-      <description>Alex and Jordan break down twenty afternoon AI videos: OpenAI's Intelligent UI rollout and Oracle's hiring copilot, Codex production monitoring, Google's ten million dollar bid for old work emails, Gemma 4 and EmbeddingGemma 2 on-device demos, plus forward deployed engineering jobs, portfolio projects that get you hired, and why agent costs explode.</description>
-      <pubDate>Fri, 09 Oct 2026 00:20:52 +0000</pubDate>
-      <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-911fea17-d92e-4242-a98f-7c399a89abdd.mp3" length="3538405" type="audio/mpeg"/>
-      <guid isPermaLink="false">daily-ai-drop-2026-10-08-pm</guid>
-      <itunes:duration>442</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
