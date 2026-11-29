@@ -11,6 +11,15 @@
     <itunes:image href="https://navdatascience.github.io/daily-ai-drop/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>The Daily AI Drop - Morning Edition, November 29, 2026</title>
+      <description>Run a recommendation model locally with vLLM-GR, switch into AI without starting over, and whether a Google certificate helps you get hired.</description>
+      <pubDate>Sun, 29 Nov 2026 11:03:06 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-2e1e4aba-bb07-4eea-adc1-d1ef3f609dba.mp3" length="1752894" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-ai-drop-2026-11-29-am</guid>
+      <itunes:duration>216</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>The Daily AI Drop - Evening Edition, November 28, 2026</title>
       <description>CrisperWhisper 2 runs speech recognition locally, Claude Code takes over video editing, Synthesia Syren makes business videos from one prompt, a seven-day plan to get serious about AI, ChatGPT hacks for 2027, and why Gemini Neon is a great model.</description>
       <pubDate>Sat, 28 Nov 2026 23:04:53 +0000</pubDate>
@@ -899,15 +908,6 @@
       <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-c22daffd-af4c-42ec-b4b3-fb29461970d9.mp3" length="3207013" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-ai-drop-2026-10-09-pm</guid>
       <itunes:duration>400</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>The Daily AI Drop - Morning Edition, October 9, 2026</title>
-      <description>Alex and Jordan break down four overnight AI videos: Fahd Mirza testing PG-Jev for plain-English database queries, pvergadia on why mathematical verification makes agents thrive in finance and coding, Sophos cutting threat response time by ninety-six percent with OpenAI Daybreak agents, and Matthew Berman's Tesla Powerwall and car backup during a power outage.</description>
-      <pubDate>Fri, 09 Oct 2026 12:00:05 +0000</pubDate>
-      <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-a7c2b89f-0c74-4fc2-9597-8e16bb3895a8.mp3" length="3567781" type="audio/mpeg"/>
-      <guid isPermaLink="false">daily-ai-drop-2026-10-09-am</guid>
-      <itunes:duration>445</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
