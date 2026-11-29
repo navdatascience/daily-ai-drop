@@ -1068,5 +1068,15 @@
     "bytes": 1752894,
     "duration_secs": 216,
     "guid": "daily-ai-drop-2026-11-29-am"
+  },
+  {
+    "title": "The Daily AI Drop - Evening Edition, November 29, 2026",
+    "description": "Claude Code tackles a famous math problem, a healthcare AI model built for the real world, and career advice for staying valuable as AI writes more code.",
+    "pub_utc": "2026-11-29T23:03:45.124179+00:00",
+    "mp3_path": "episodes/2026-11-29/pm/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-83ccd27a-c4bd-4ac8-8093-cdf0028c9eb7.mp3",
+    "bytes": 2149566,
+    "duration_secs": 266,
+    "guid": "daily-ai-drop-2026-11-29-pm"
   }
 ]
