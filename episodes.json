@@ -1088,5 +1088,15 @@
     "bytes": 2091774,
     "duration_secs": 259,
     "guid": "daily-ai-drop-2026-11-30-am"
+  },
+  {
+    "title": "The Daily AI Drop - Evening Edition, November 30, 2026",
+    "description": "Four years of ChatGPT, Stripe's AI company brain, recursive self-improvement, and why one AI training run costs over a hundred million dollars.",
+    "pub_utc": "2026-11-30T23:06:11.430146Z",
+    "mp3_path": "episodes/2026-11-30/pm/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-9bdfd277-0477-444b-941b-34c00769a09c.mp3",
+    "bytes": 3013566,
+    "duration_secs": 374,
+    "guid": "daily-ai-drop-2026-11-30-pm"
   }
 ]
