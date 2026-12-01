@@ -11,6 +11,15 @@
     <itunes:image href="https://navdatascience.github.io/daily-ai-drop/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>The Daily AI Drop - Morning Edition, December 1, 2026</title>
+      <description>Mistral's Clipstral searches images and videos locally, AI labs and the encryption scare, the easiest path from Python to Gen AI, and two questions about AI consciousness and retirement.</description>
+      <pubDate>Tue, 01 Dec 2026 11:03:08 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-d9f5f101-c7a1-4470-8472-417101b79913.mp3" length="1897662" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-ai-drop-2026-12-01-am</guid>
+      <itunes:duration>234</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>The Daily AI Drop - Evening Edition, November 30, 2026</title>
       <description>Four years of ChatGPT, Stripe's AI company brain, recursive self-improvement, and why one AI training run costs over a hundred million dollars.</description>
       <pubDate>Mon, 30 Nov 2026 23:06:11 +0000</pubDate>
@@ -899,15 +908,6 @@
       <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-e10861e7-9f80-471e-939a-d3d858f6528e.mp3" length="2346469" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-ai-drop-2026-10-12-am</guid>
       <itunes:duration>293</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>The Daily AI Drop - Evening Edition, October 11, 2026</title>
-      <description>Two afternoon AI videos: Fahd Mirza tests Microsoft's new Decision-1 decision-scoring model — fast, cheap structured judgments now rivaling TypeSafe's Jev — and Nate B. Jones argues that taste, agency, focus, resourcefulness, and follow-through are the five human skills getting more valuable as AI gets smarter.</description>
-      <pubDate>Mon, 12 Oct 2026 00:10:44 +0000</pubDate>
-      <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-bdcd0adc-7520-4145-95b3-445b98f97aa0.mp3" length="2556133" type="audio/mpeg"/>
-      <guid isPermaLink="false">daily-ai-drop-2026-10-11-pm</guid>
-      <itunes:duration>319</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
