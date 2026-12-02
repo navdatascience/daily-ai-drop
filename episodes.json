@@ -1128,5 +1128,15 @@
     "bytes": 5027070,
     "duration_secs": 312,
     "guid": "daily-ai-drop-2026-12-02-am"
+  },
+  {
+    "title": "The Daily AI Drop - Evening Edition, December 2, 2026",
+    "description": "OpenAI's Dots roll out worldwide, Salesforce bets the app era is ending, Codex gets creative, and Flint 1.1 gets a hands-on test.",
+    "pub_utc": "2026-12-02T23:03:19Z",
+    "mp3_path": "episodes/2026-12-02/pm/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-60542a28-740c-472b-a893-9cccf53d5531.mp3",
+    "bytes": 8178942,
+    "duration_secs": 509,
+    "guid": "daily-ai-drop-2026-12-02-pm"
   }
 ]
