@@ -24,7 +24,7 @@ Six new videos overnight, spanning healthcare, model training, education, layoff
 
 ## How AI Models Are Trained: Pre-Training & GPU Clusters Simplified — Priyanka Vergadia
 
-- https://www.youtube.com/watch?v=8RZ4T5efjAk
+- https://www.youtube.com/watch?v=SPwa5Bjh2d0
 - How does a model like ChatGPT learn from billions of words, and why does training a powerful LLM require massive GPU clusters and millions of dollars? Vergadia walks through pre-training step by step in plain language — how a model learns patterns in language, builds understanding from raw text, and why scale matters so much. The kind of grounding that makes every other AI headline easier to read.
 
 ## Unlimited SVG: Turn Any Image into Editable SVG Locally — Fahd Mirza
