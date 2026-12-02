@@ -11,6 +11,15 @@
     <itunes:image href="https://navdatascience.github.io/daily-ai-drop/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>The Daily AI Drop - Morning Edition, December 2, 2026</title>
+      <description>Suleyman on AI in healthcare, OpenAI at AWS re:Invent, Gagan Biyani on layoffs and education, how models are trained, and a local SVG tool.</description>
+      <pubDate>Wed, 02 Dec 2026 11:01:15 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-8101ad1d-42da-4548-9a4e-d839f9c2431f.mp3" length="5027070" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-ai-drop-2026-12-02-am</guid>
+      <itunes:duration>312</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>The Daily AI Drop - Evening Edition, December 1, 2026</title>
       <description>Amazon's open-weights Ergo model, Codex Cloud gains a browser, Suleyman's warning for the next year and a half, and what AI means for your job in 2030.</description>
       <pubDate>Tue, 01 Dec 2026 23:07:51 +0000</pubDate>
@@ -899,15 +908,6 @@
       <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-4d6954ad-ee45-4489-95ce-47bc9ff48c96.mp3" length="2128357" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-ai-drop-2026-10-13-am</guid>
       <itunes:duration>266</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>The Daily AI Drop - Evening Edition, October 12, 2026</title>
-      <description>Five new videos: a local 35B vision model from Fahd Mirza, Mehul Mohan on AI influencer scams, fixing AI website slop, Microsoft dev news, and OpenAI's Codex taking on code review.</description>
-      <pubDate>Tue, 13 Oct 2026 00:14:05 +0000</pubDate>
-      <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-cd32c6b0-5755-482b-a050-cfe1da618eb4.mp3" length="2702437" type="audio/mpeg"/>
-      <guid isPermaLink="false">daily-ai-drop-2026-10-12-pm</guid>
-      <itunes:duration>337</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
