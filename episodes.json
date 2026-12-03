@@ -1138,5 +1138,15 @@
     "bytes": 8178942,
     "duration_secs": 509,
     "guid": "daily-ai-drop-2026-12-02-pm"
+  },
+  {
+    "title": "The Daily AI Drop - Morning Edition, December 3, 2026",
+    "description": "Overnight AI news: Google's CellGemma predicts drug responses locally, OpenAI's research agents run a lab in a box, and a Waymo gets egged thirty times.",
+    "pub_utc": "2026-12-03T11:02:25.309061Z",
+    "mp3_path": "episodes/2026-12-03/am/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-adaec43f-5bca-44c1-a97e-d9cb90b48a5b.mp3",
+    "bytes": 4846974,
+    "duration_secs": 301,
+    "guid": "daily-ai-drop-2026-12-03-am"
   }
 ]
