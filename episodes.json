@@ -1148,5 +1148,15 @@
     "bytes": 4846974,
     "duration_secs": 301,
     "guid": "daily-ai-drop-2026-12-03-am"
+  },
+  {
+    "title": "The Daily AI Drop - Evening Edition, December 3, 2026",
+    "description": "Post-quantum encryption warnings, MiniMax M4, MedGemma 2, voice AI and agents that build whole teams \u2014 twenty-two new videos in one big afternoon.",
+    "pub_utc": "2026-12-03T23:05:45.559375Z",
+    "mp3_path": "episodes/2026-12-03/pm/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-6f6f693c-137d-4be1-a161-b0986d1c9140.mp3",
+    "bytes": 9499902,
+    "duration_secs": 592,
+    "guid": "daily-ai-drop-2026-12-03-pm"
   }
 ]
