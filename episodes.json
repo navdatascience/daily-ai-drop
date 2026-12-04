@@ -1158,5 +1158,15 @@
     "bytes": 9499902,
     "duration_secs": 592,
     "guid": "daily-ai-drop-2026-12-03-pm"
+  },
+  {
+    "title": "The Daily AI Drop - Morning Edition, December 4, 2026",
+    "description": "OpenAI drops ChatGPT Sites tutorials and a full GPT-Live voice course, Qwen4 gets tested locally, and the encryption warning gets a follow-up.",
+    "pub_utc": "2026-12-04T11:01:12.980238Z",
+    "mp3_path": "episodes/2026-12-04/am/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-7b6c1755-d31f-4903-aa1a-a406f4af577f.mp3",
+    "bytes": 5573502,
+    "duration_secs": 347,
+    "guid": "daily-ai-drop-2026-12-04-am"
   }
 ]
