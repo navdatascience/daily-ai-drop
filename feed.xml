@@ -11,6 +11,15 @@
     <itunes:image href="https://navdatascience.github.io/daily-ai-drop/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>The Daily AI Drop - Evening Edition, December 4, 2026</title>
+      <description>Agents gain memory, voices and real jobs: Cursor's shake-up, shared agent memory, OpenAI dots, GoDaddy security, and fifteen new videos from Friday afternoon.</description>
+      <pubDate>Fri, 04 Dec 2026 23:01:38 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-20417ccb-db0a-40d2-9afe-15135c6d8dd7.mp3" length="5436414" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-ai-drop-2026-12-04-pm</guid>
+      <itunes:duration>338</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>The Daily AI Drop - Morning Edition, December 4, 2026</title>
       <description>OpenAI drops ChatGPT Sites tutorials and a full GPT-Live voice course, Qwen4 gets tested locally, and the encryption warning gets a follow-up.</description>
       <pubDate>Fri, 04 Dec 2026 11:01:12 +0000</pubDate>
@@ -899,15 +908,6 @@
       <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-9490cb6d-35f2-40dc-9d10-5f22f6a6d429.mp3" length="3625765" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-ai-drop-2026-10-15-pm</guid>
       <itunes:duration>453</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>The Daily AI Drop - Morning Edition, October 15, 2026</title>
-      <description>Alex and Jordan break down 2 fresh overnight AI videos: Fahd Mirza's local test of Liquid AI's LFM2.5 24B-A2B against Qwen, and Nate B Jones on whether AI is actually making us more productive.</description>
-      <pubDate>Thu, 15 Oct 2026 11:58:20 +0000</pubDate>
-      <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-864ec2ff-1c4b-440b-913b-783ae8bfa2fb.mp3" length="1927333" type="audio/mpeg"/>
-      <guid isPermaLink="false">daily-ai-drop-2026-10-15-am</guid>
-      <itunes:duration>240</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
