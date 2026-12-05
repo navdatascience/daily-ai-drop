@@ -1178,5 +1178,15 @@
     "bytes": 5436414,
     "duration_secs": 338,
     "guid": "daily-ai-drop-2026-12-04-pm"
+  },
+  {
+    "title": "The Daily AI Drop - Morning Edition, December 5, 2026",
+    "description": "Qwen4 runs on a CPU and eight gigabytes of VRAM, Gateway X launches its seedstrapping fellowship, and a fifteen year old joins an AI course.",
+    "pub_utc": "2026-12-05T11:01:04.702648Z",
+    "mp3_path": "episodes/2026-12-05/am/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-9f4c7a24-8685-401e-be4a-5f9d90701a86.mp3",
+    "bytes": 4548222,
+    "duration_secs": 283,
+    "guid": "daily-ai-drop-2026-12-05-am"
   }
 ]
