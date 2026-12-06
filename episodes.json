@@ -1198,5 +1198,15 @@
     "bytes": 5952510,
     "duration_secs": 370,
     "guid": "daily-ai-drop-2026-12-05-pm"
+  },
+  {
+    "title": "The Daily AI Drop - Morning Edition, December 6, 2026",
+    "description": "A quiet Sunday overnight with two videos: Fahd Mirza tests a looped Qwen4 model locally, and Gagan Biyani shares what he would do at fourteen in 2026.",
+    "pub_utc": "2026-12-06T11:02:42.651678Z",
+    "mp3_path": "episodes/2026-12-06/am/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-0873b2eb-e1ee-4fe8-82b6-0dffc01fde11.mp3",
+    "bytes": 5233662,
+    "duration_secs": 325,
+    "guid": "daily-ai-drop-2026-12-06-am"
   }
 ]
