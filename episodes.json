@@ -1208,5 +1208,15 @@
     "bytes": 5233662,
     "duration_secs": 325,
     "guid": "daily-ai-drop-2026-12-06-am"
+  },
+  {
+    "title": "The Daily AI Drop - Evening Edition, December 6, 2026",
+    "description": "Smarter models are not enough: Nate B. Jones on adoption, Greg Isenberg on voice decision models, evals before shipping, AI careers, uncensored Qwen4, and an agent that tried to shop in Diablo.",
+    "pub_utc": "2026-12-06T23:01:12.241671Z",
+    "mp3_path": "episodes/2026-12-06/pm/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-053b85c8-6f62-4b86-9bcc-843a9c570384.mp3",
+    "bytes": 5131134,
+    "duration_secs": 319,
+    "guid": "daily-ai-drop-2026-12-06-pm"
   }
 ]
