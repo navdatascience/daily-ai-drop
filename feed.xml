@@ -11,6 +11,15 @@
     <itunes:image href="https://navdatascience.github.io/daily-ai-drop/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>The Daily AI Drop - Evening Edition, December 7, 2026</title>
+      <description>Agents get real jobs: decision models get cheaper, LangChain ships a managed coding agent, FurtherAI finishes insurance workflows, and Viktor, VoiceStudio, viral distribution, and humanoid factories round out thirteen videos.</description>
+      <pubDate>Mon, 07 Dec 2026 23:01:52 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-612faaab-c366-4628-b837-f020d05a4546.mp3" length="6690942" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-ai-drop-2026-12-07-pm</guid>
+      <itunes:duration>416</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>The Daily AI Drop - Morning Edition, December 7, 2026</title>
       <description>A quiet Sunday overnight with three videos: Fahd Mirza speeds up Qwen4 locally with multi-token prediction, Greg Isenberg on applying to jobs, and Aish Reganti on why system design now decides senior interviews.</description>
       <pubDate>Mon, 07 Dec 2026 11:01:29 +0000</pubDate>
@@ -899,15 +908,6 @@
       <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-1ea07a27-d73b-486c-accf-c258a3d99eab.mp3" length="2660965" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-ai-drop-2026-10-18-pm</guid>
       <itunes:duration>332</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>The Daily AI Drop - Morning Edition, October 18, 2026</title>
-      <description>Alex and Jordan cover a quiet Saturday night: Nate B. Jones on choosing model vs effort, and Aishwarya Srinivasan's interview with Google Fellow Chris Pinkney on preparing enterprise data for AI with knowledge graphs.</description>
-      <pubDate>Sun, 18 Oct 2026 11:58:50 +0000</pubDate>
-      <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-cc96c06b-0894-48c8-a3e0-146465c560d3.mp3" length="2145061" type="audio/mpeg"/>
-      <guid isPermaLink="false">daily-ai-drop-2026-10-18-am</guid>
-      <itunes:duration>268</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
