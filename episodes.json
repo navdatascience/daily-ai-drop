@@ -1218,5 +1218,15 @@
     "bytes": 5131134,
     "duration_secs": 319,
     "guid": "daily-ai-drop-2026-12-06-pm"
+  },
+  {
+    "title": "The Daily AI Drop - Morning Edition, December 7, 2026",
+    "description": "A quiet Sunday overnight with three videos: Fahd Mirza speeds up Qwen4 locally with multi-token prediction, Greg Isenberg on applying to jobs, and Aish Reganti on why system design now decides senior interviews.",
+    "pub_utc": "2026-12-07T11:01:29.707710Z",
+    "mp3_path": "episodes/2026-12-07/am/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-8853ec78-5c7e-4ccc-b711-6a11a2c90875.mp3",
+    "bytes": 5098110,
+    "duration_secs": 317,
+    "guid": "daily-ai-drop-2026-12-07-am"
   }
 ]
