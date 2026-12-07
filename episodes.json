@@ -1228,5 +1228,15 @@
     "bytes": 5098110,
     "duration_secs": 317,
     "guid": "daily-ai-drop-2026-12-07-am"
+  },
+  {
+    "title": "The Daily AI Drop - Evening Edition, December 7, 2026",
+    "description": "Agents get real jobs: decision models get cheaper, LangChain ships a managed coding agent, FurtherAI finishes insurance workflows, and Viktor, VoiceStudio, viral distribution, and humanoid factories round out thirteen videos.",
+    "pub_utc": "2026-12-07T23:01:52.892262Z",
+    "mp3_path": "episodes/2026-12-07/pm/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-612faaab-c366-4628-b837-f020d05a4546.mp3",
+    "bytes": 6690942,
+    "duration_secs": 416,
+    "guid": "daily-ai-drop-2026-12-07-pm"
   }
 ]
