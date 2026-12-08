@@ -1238,5 +1238,15 @@
     "bytes": 6690942,
     "duration_secs": 416,
     "guid": "daily-ai-drop-2026-12-07-pm"
+  },
+  {
+    "title": "The Daily AI Drop - Morning Edition, December 8, 2026",
+    "description": "Trust is the theme overnight: Fabric IQ ontology for governed agent data, LangChain on trusting an LLM judge, Fahd Mirza testing MiniCPM5 locally for on-device agents, and Microsoft on taking agents to production in regulated organizations.",
+    "pub_utc": "2026-12-08T11:01:41.745930Z",
+    "mp3_path": "episodes/2026-12-08/am/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-b7e5df1d-edad-4959-b137-555281b85d39.mp3",
+    "bytes": 5907582,
+    "duration_secs": 367,
+    "guid": "daily-ai-drop-2026-12-08-am"
   }
 ]
