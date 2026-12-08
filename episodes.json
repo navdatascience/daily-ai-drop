@@ -1248,5 +1248,15 @@
     "bytes": 5907582,
     "duration_secs": 367,
     "guid": "daily-ai-drop-2026-12-08-am"
+  },
+  {
+    "title": "The Daily AI Drop - Evening Edition, December 8, 2026",
+    "description": "Agents get receipts: stealth and image model tests, token marketplaces and AI gateways, Atlas and Sierra on accountable coding agents, 2027 learning and predictions, and creator distribution at scale across seventeen videos.",
+    "pub_utc": "2026-12-08T23:02:22.916095Z",
+    "mp3_path": "episodes/2026-12-08/pm/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-e0a6dbf4-2b3a-44cf-8644-50578b03ba05.mp3",
+    "bytes": 7833342,
+    "duration_secs": 488,
+    "guid": "daily-ai-drop-2026-12-08-pm"
   }
 ]
