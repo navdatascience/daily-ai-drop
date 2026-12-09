@@ -1258,5 +1258,15 @@
     "bytes": 7833342,
     "duration_secs": 488,
     "guid": "daily-ai-drop-2026-12-08-pm"
+  },
+  {
+    "title": "The Daily AI Drop - Morning Edition, December 9, 2026",
+    "description": "AI goes to work in ordinary jobs: ChatGPT for Real Estate, organic distribution, Gemini 4 Neon builds, AI video editing, local image restoration, and an agent tested against five impostors at the password desk.",
+    "pub_utc": "2026-12-09T11:01:47.892390Z",
+    "mp3_path": "episodes/2026-12-09/am/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-0f9c328c-8fc8-451b-b5bb-d653c3958fb3.mp3",
+    "bytes": 5433342,
+    "duration_secs": 338,
+    "guid": "daily-ai-drop-2026-12-09-am"
   }
 ]
