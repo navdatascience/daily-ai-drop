@@ -1288,5 +1288,15 @@
     "bytes": 5926014,
     "duration_secs": 369,
     "guid": "daily-ai-drop-2026-12-10-am"
+  },
+  {
+    "title": "The Daily AI Drop - Evening Edition, December 10, 2026",
+    "description": "Control is the theme across thirteen videos: ChatGPT Dot and Space, Claude Explore, Nano Banana 3 layers, phone vision, Flung 8B locally, agent swarms and departments, career proof, and Azure SQL vectors.",
+    "pub_utc": "2026-12-10T23:01:29.043452+00:00",
+    "mp3_path": "episodes/2026-12-10/pm/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-62469dab-ddf4-4eee-8116-3659e6d8b08d.mp3",
+    "bytes": 7721982,
+    "duration_secs": 481,
+    "guid": "daily-ai-drop-2026-12-10-pm"
   }
 ]
