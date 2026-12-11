@@ -1308,5 +1308,15 @@
     "bytes": 5497470,
     "duration_secs": 342,
     "guid": "daily-ai-drop-2026-12-11-am"
+  },
+  {
+    "title": "The Daily AI Drop - Evening Edition, December 11, 2026",
+    "description": "GPT-6.3 Astra dominates twenty four videos: OpenAI perception and building claims, Google calibrated decisions and Nano Banana 3 layers, Anthropic new podcast, local transcription, subagents, and model routing.",
+    "pub_utc": "2026-12-11T23:02:22.536687+00:00",
+    "mp3_path": "episodes/2026-12-11/pm/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-a04eec96-ec45-45e3-a23e-66fc90bc22c4.mp3",
+    "bytes": 8243454,
+    "duration_secs": 513,
+    "guid": "daily-ai-drop-2026-12-11-pm"
   }
 ]
