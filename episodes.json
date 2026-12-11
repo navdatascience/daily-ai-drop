@@ -1298,5 +1298,15 @@
     "bytes": 7721982,
     "duration_secs": 481,
     "guid": "daily-ai-drop-2026-12-10-pm"
+  },
+  {
+    "title": "The Daily AI Drop - Morning Edition, December 11, 2026",
+    "description": "Proof is the overnight theme across eight videos: agent security and double refunds, Nano Banana 3 builds, cloning a SaaS app and replacing Wispr Flow, Qwen4 on Basalt at nine hundred twenty seven tokens per second, and resume buzzwords you must be able to explain.",
+    "pub_utc": "2026-12-11T11:02:19.330570Z",
+    "mp3_path": "episodes/2026-12-11/am/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-8d7dad80-1c13-44a0-ac45-8f4755e749ff.mp3",
+    "bytes": 5497470,
+    "duration_secs": 342,
+    "guid": "daily-ai-drop-2026-12-11-am"
   }
 ]
