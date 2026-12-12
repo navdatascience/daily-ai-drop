@@ -1328,5 +1328,15 @@
     "bytes": 7693950,
     "duration_secs": 479,
     "guid": "daily-ai-drop-2026-12-12-am"
+  },
+  {
+    "title": "The Daily AI Drop - Evening Edition, December 12, 2026",
+    "description": "Nine videos on trust versus hype: Astra prompting and a blunt cost pushback, games and the end of Blender, five open-source agent platforms, MedGemma 2 medical tests locally, and becoming an AI engineer.",
+    "pub_utc": "2026-12-12T23:04:49.558569+00:00",
+    "mp3_path": "episodes/2026-12-12/pm/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-a004fb97-3a94-43b1-b9bb-4f2c118b3ba5.mp3",
+    "bytes": 5691774,
+    "duration_secs": 354,
+    "guid": "daily-ai-drop-2026-12-12-pm"
   }
 ]
