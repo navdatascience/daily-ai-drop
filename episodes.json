@@ -1318,5 +1318,15 @@
     "bytes": 8243454,
     "duration_secs": 513,
     "guid": "daily-ai-drop-2026-12-11-pm"
+  },
+  {
+    "title": "The Daily AI Drop - Morning Edition, December 12, 2026",
+    "description": "Seven overnight videos on making money with GPT-6.3 Astra, fine-tuning Qwen4 locally, a passport breach across six countries, and why more agents, context, and RAG do not guarantee better answers.",
+    "pub_utc": "2026-12-12T11:04:01.666225+00:00",
+    "mp3_path": "episodes/2026-12-12/am/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-b03112a7-8523-4424-ae00-6d4beac9ccda.mp3",
+    "bytes": 7693950,
+    "duration_secs": 479,
+    "guid": "daily-ai-drop-2026-12-12-am"
   }
 ]
