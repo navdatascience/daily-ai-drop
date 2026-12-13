@@ -1348,5 +1348,15 @@
     "bytes": 4724094,
     "duration_secs": 294,
     "guid": "daily-ai-drop-2026-12-13-am"
+  },
+  {
+    "title": "The Daily AI Drop - Evening Edition, December 13, 2026",
+    "description": "Five Sunday videos on customizable Hermes agents, Lean formal verification, local ACE Music generation, simpler prompts, and whether Anthropic is further ahead than it looks.",
+    "pub_utc": "2026-12-13T23:02:34.452650+00:00",
+    "mp3_path": "episodes/2026-12-13/pm/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-903ed7c7-5489-4a99-b8d2-fa247cf7d472.mp3",
+    "bytes": 5511294,
+    "duration_secs": 343,
+    "guid": "daily-ai-drop-2026-12-13-pm"
   }
 ]
