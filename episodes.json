@@ -1358,5 +1358,15 @@
     "bytes": 5511294,
     "duration_secs": 343,
     "guid": "daily-ai-drop-2026-12-13-pm"
+  },
+  {
+    "title": "The Daily AI Drop - Morning Edition, December 14, 2026",
+    "description": "Three overnight videos on using Astra in non-AI industries, cutting Qwen4 quantization drift by forty-two percent, and why an agent is only as smart as its context.",
+    "pub_utc": "2026-12-14T11:05:11.576410+00:00",
+    "mp3_path": "episodes/2026-12-14/am/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-3f474870-cdfd-49f4-ab07-ddd2528c7c4d.mp3",
+    "bytes": 4342014,
+    "duration_secs": 270,
+    "guid": "daily-ai-drop-2026-12-14-am"
   }
 ]
