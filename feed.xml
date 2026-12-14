@@ -11,6 +11,15 @@
     <itunes:image href="https://navdatascience.github.io/daily-ai-drop/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>The Daily AI Drop - Morning Edition, December 14, 2026</title>
+      <description>Three overnight videos on using Astra in non-AI industries, cutting Qwen4 quantization drift by forty-two percent, and why an agent is only as smart as its context.</description>
+      <pubDate>Mon, 14 Dec 2026 11:05:11 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-3f474870-cdfd-49f4-ab07-ddd2528c7c4d.mp3" length="4342014" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-ai-drop-2026-12-14-am</guid>
+      <itunes:duration>270</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>The Daily AI Drop - Evening Edition, December 13, 2026</title>
       <description>Five Sunday videos on customizable Hermes agents, Lean formal verification, local ACE Music generation, simpler prompts, and whether Anthropic is further ahead than it looks.</description>
       <pubDate>Sun, 13 Dec 2026 23:02:34 +0000</pubDate>
@@ -899,15 +908,6 @@
       <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-b15ea6a8-4f71-4791-b0eb-5283877dd16f.mp3" length="2925541" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-ai-drop-2026-10-25-am</guid>
       <itunes:duration>365</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>The Daily AI Drop - Evening Edition, October 24, 2026</title>
-      <description>An evening of security and trust: a tiny local NVIDIA model, attackers hunting AI API keys, a personal hacking survival guide, and questions about Kimi K3.1's benchmark scores.</description>
-      <pubDate>Sun, 25 Oct 2026 00:03:24 +0000</pubDate>
-      <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-a729bb9b-5fdf-4c8f-9ade-3a28387d9559.mp3" length="2659237" type="audio/mpeg"/>
-      <guid isPermaLink="false">daily-ai-drop-2026-10-24-pm</guid>
-      <itunes:duration>332</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
