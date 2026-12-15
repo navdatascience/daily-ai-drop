@@ -1388,5 +1388,15 @@
     "bytes": 5639780,
     "duration_secs": 351,
     "guid": "daily-ai-drop-2026-12-15-am"
+  },
+  {
+    "title": "The Daily AI Drop - Evening Edition, December 15, 2026",
+    "description": "Twenty-two videos on agents in everyday work: ChatGPT controlling a Mac by voice, Anthropic's global survey, a Codex-designed drone, Tax Checkup, Gemini Decision 2, and Qwen versus DeepSeek.",
+    "pub_utc": "2026-12-15T23:03:23.249001+00:00",
+    "mp3_path": "episodes/2026-12-15/pm/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-cc4c8b4f-c9ba-4253-81b0-1bc75daa4e84.mp3",
+    "bytes": 4801508,
+    "duration_secs": 298,
+    "guid": "daily-ai-drop-2026-12-15-pm"
   }
 ]
