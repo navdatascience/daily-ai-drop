@@ -11,6 +11,15 @@
     <itunes:image href="https://navdatascience.github.io/daily-ai-drop/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>The Daily AI Drop - Morning Edition, December 15, 2026</title>
+      <description>Five overnight videos: a QA testing agent, GPT-6.3 Astra directing a Rachmaninoff performance, a fact-check on the claimed Qwen and DeepSeek fine, xQc building games with AI, and a free resource for forward deployed engineers.</description>
+      <pubDate>Tue, 15 Dec 2026 11:03:31 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-6d27f291-3e25-42a7-81ae-32d8f8904819.mp3" length="5639780" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-ai-drop-2026-12-15-am</guid>
+      <itunes:duration>351</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>The Daily AI Drop - Evening Edition, December 14, 2026</title>
       <description>Nineteen videos on computer control: Skydive in ChatGPT, DeepSeek V4.1 Flash computer use, Astra tested on real work, Cloudflare and Mozilla security, LangSmith Engine, and staying in control of your agents.</description>
       <pubDate>Mon, 14 Dec 2026 23:03:16 +0000</pubDate>
@@ -898,15 +907,6 @@
       <pubDate>Mon, 26 Oct 2026 11:59:33 +0000</pubDate>
       <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-56fb4e89-0518-4f8b-a26a-cfc24efff5d2.mp3" length="2386597" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-ai-drop-2026-10-26-am</guid>
-      <itunes:duration>298</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>The Daily AI Drop - Evening Edition, October 25, 2026</title>
-      <description>Alex and Jordan cover three afternoon drops: Fahd Mirza testing FLUX 3 Klein locally and asking whether image generation has plateaued, a startup that closed after ChatGPT arrived, and Nate B. Jones on why enterprise AI pricing works differently than you think.</description>
-      <pubDate>Mon, 26 Oct 2026 00:17:20 +0000</pubDate>
-      <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-39eda817-538c-461c-8071-cfdb380c2775.mp3" length="2386021" type="audio/mpeg"/>
-      <guid isPermaLink="false">daily-ai-drop-2026-10-25-pm</guid>
       <itunes:duration>298</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
