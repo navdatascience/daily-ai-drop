@@ -11,6 +11,15 @@
     <itunes:image href="https://navdatascience.github.io/daily-ai-drop/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>The Daily AI Drop - Evening Edition, December 16, 2026</title>
+      <description>Twenty videos on trust and verification: AI hacking and formal verification, Daybreak security reviews at Brex, DeepSeek V4.1 Flash, Gemini Live Duplex, raven-1 agent evaluation, and a self-running Grok Bot business.</description>
+      <pubDate>Wed, 16 Dec 2026 23:08:52 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-4d254da8-bb12-4565-ad33-5d47aab02d56.mp3" length="7026788" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-ai-drop-2026-12-16-pm</guid>
+      <itunes:duration>437</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>The Daily AI Drop - Morning Edition, December 16, 2026</title>
       <description>Eleven overnight videos on AI disappearing into everyday tools: Skydive voice control, agents in Blender, local decision models, an AI film in theaters, and real-time translation in phone calls.</description>
       <pubDate>Wed, 16 Dec 2026 11:03:09 +0000</pubDate>
@@ -899,15 +908,6 @@
       <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-db94328f-3338-4c67-9804-9ed24938753c.mp3" length="3238501" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-ai-drop-2026-10-27-pm</guid>
       <itunes:duration>404</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>The Daily AI Drop - Morning Edition, October 27, 2026</title>
-      <description>Alex and Jordan cover five overnight drops: Anthropic's S-1 IPO filing, Devin triaging Slack at Cognition, a giant DeepSeek model running on one GPU, Microsoft's hybrid factory agents, and no-code Claude agents.</description>
-      <pubDate>Tue, 27 Oct 2026 12:00:01 +0000</pubDate>
-      <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-7c0e22d7-d90a-4bbf-9460-45d67bb3d098.mp3" length="2854885" type="audio/mpeg"/>
-      <guid isPermaLink="false">daily-ai-drop-2026-10-27-am</guid>
-      <itunes:duration>356</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
