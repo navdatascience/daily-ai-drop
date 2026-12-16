@@ -1408,5 +1408,15 @@
     "bytes": 5214692,
     "duration_secs": 324,
     "guid": "daily-ai-drop-2026-12-16-am"
+  },
+  {
+    "title": "The Daily AI Drop - Evening Edition, December 16, 2026",
+    "description": "Twenty videos on trust and verification: AI hacking and formal verification, Daybreak security reviews at Brex, DeepSeek V4.1 Flash, Gemini Live Duplex, raven-1 agent evaluation, and a self-running Grok Bot business.",
+    "pub_utc": "2026-12-16T23:08:52.644103+00:00",
+    "mp3_path": "episodes/2026-12-16/pm/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-4d254da8-bb12-4565-ad33-5d47aab02d56.mp3",
+    "bytes": 7026788,
+    "duration_secs": 437,
+    "guid": "daily-ai-drop-2026-12-16-pm"
   }
 ]
