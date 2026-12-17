@@ -1418,5 +1418,15 @@
     "bytes": 7026788,
     "duration_secs": 437,
     "guid": "daily-ai-drop-2026-12-16-pm"
+  },
+  {
+    "title": "The Daily AI Drop - Morning Edition, December 17, 2026",
+    "description": "Eight overnight videos on AI moving into real workflows: a voice agent that knows when to talk, production guardrails, fact-checked finance claims, Codex at PerfectTed and MIXI, Messi planning a vacation, and AI career advice.",
+    "pub_utc": "2026-12-17T11:02:57.251018+00:00",
+    "mp3_path": "episodes/2026-12-17/am/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-dd5e0f93-b4bc-45a7-9940-4fb9d1682821.mp3",
+    "bytes": 5269220,
+    "duration_secs": 328,
+    "guid": "daily-ai-drop-2026-12-17-am"
   }
 ]
