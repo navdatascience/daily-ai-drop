@@ -1428,5 +1428,15 @@
     "bytes": 5269220,
     "duration_secs": 328,
     "guid": "daily-ai-drop-2026-12-17-am"
+  },
+  {
+    "title": "The Daily AI Drop - Evening Edition, December 17, 2026",
+    "description": "Twenty videos on agents doing real work: Claude Conjectures and science grants, CodeRabbit testing Astra, Mistral 5 Nano and Flash, Raven-1 trace mining, and a Grok Bot business.",
+    "pub_utc": "2026-12-17T23:03:06.353698+00:00",
+    "mp3_path": "episodes/2026-12-17/pm/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-fbe2947c-a8f6-4bd9-bb7d-b313d830c37b.mp3",
+    "bytes": 6389732,
+    "duration_secs": 398,
+    "guid": "daily-ai-drop-2026-12-17-pm"
   }
 ]
