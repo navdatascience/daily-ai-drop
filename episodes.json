@@ -1438,5 +1438,15 @@
     "bytes": 6389732,
     "duration_secs": 398,
     "guid": "daily-ai-drop-2026-12-17-pm"
+  },
+  {
+    "title": "The Daily AI Drop - Morning Edition, December 18, 2026",
+    "description": "Twelve overnight videos on agents getting closer: ChatGPT plugins and dot on Apple Watch, a Grok Bot running a small business, Skydive versus computer use, who owns an agent when it goes wrong, and learning agentic system design.",
+    "pub_utc": "2026-12-18T11:05:30.534081+00:00",
+    "mp3_path": "episodes/2026-12-18/am/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-9a054756-5606-4759-a1c6-1a59f13c5343.mp3",
+    "bytes": 6049892,
+    "duration_secs": 376,
+    "guid": "daily-ai-drop-2026-12-18-am"
   }
 ]
