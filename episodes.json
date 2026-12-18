@@ -1448,5 +1448,15 @@
     "bytes": 6049892,
     "duration_secs": 376,
     "guid": "daily-ai-drop-2026-12-18-am"
+  },
+  {
+    "title": "The Daily AI Drop - Evening Edition, December 18, 2026",
+    "description": "Twenty videos on AI you can show, test, and verify: a critical Node.js flaw, GPT-Live 1.2 live video, showing Astra what you want, Grok Bot marketing, agent benchmarks, and an AI that cheated at Minecraft.",
+    "pub_utc": "2026-12-18T23:04:08.264503+00:00",
+    "mp3_path": "episodes/2026-12-18/pm/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-03fe4d13-50aa-4fc4-bf73-20f35da71803.mp3",
+    "bytes": 6948068,
+    "duration_secs": 432,
+    "guid": "daily-ai-drop-2026-12-18-pm"
   }
 ]
