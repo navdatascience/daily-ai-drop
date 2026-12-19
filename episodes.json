@@ -1458,5 +1458,15 @@
     "bytes": 6948068,
     "duration_secs": 432,
     "guid": "daily-ai-drop-2026-12-18-pm"
+  },
+  {
+    "title": "The Daily AI Drop - Morning Edition, December 19, 2026",
+    "description": "Five overnight videos on trying and learning AI: what is new with GPT-6.3 Astra, Meta Muse Glimmer 1.5 on one GPU, and Aishwarya Srinivasan on free resources, learning through a game, and thirteen topics to master.",
+    "pub_utc": "2026-12-19T11:01:27.479619+00:00",
+    "mp3_path": "episodes/2026-12-19/am/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-563efdd5-74ba-4ac9-8b33-75f96ea6be93.mp3",
+    "bytes": 4506980,
+    "duration_secs": 280,
+    "guid": "daily-ai-drop-2026-12-19-am"
   }
 ]
