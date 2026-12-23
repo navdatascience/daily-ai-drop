@@ -1538,5 +1538,15 @@
     "bytes": 5660900,
     "duration_secs": 352,
     "guid": "daily-ai-drop-2026-12-23-am"
+  },
+  {
+    "title": "The Daily AI Drop - Evening Edition, December 23, 2026",
+    "description": "Fourteen daytime videos on MiniMax M4, local models, agent masterclasses, 2027 career skills, new Claude features, and OpenAI holiday shorts.",
+    "pub_utc": "2026-12-23T23:03:57.405539+00:00",
+    "mp3_path": "episodes/2026-12-23/pm/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-da9a23b0-25ff-4f93-b8aa-95719dcf66e9.mp3",
+    "bytes": 6619748,
+    "duration_secs": 412,
+    "guid": "daily-ai-drop-2026-12-23-pm"
   }
 ]
