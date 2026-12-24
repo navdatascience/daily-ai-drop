@@ -1548,5 +1548,15 @@
     "bytes": 6619748,
     "duration_secs": 412,
     "guid": "daily-ai-drop-2026-12-23-pm"
+  },
+  {
+    "title": "The Daily AI Drop - Evening Edition, December 24, 2026",
+    "description": "Eight Christmas Eve videos on agents growing up: millions of agents going rogue, eight production patterns, Jerry Liu on evals, a Kimi versus Glimmer shootout, and getting more from GPT-6.3 Astra.",
+    "pub_utc": "2026-12-24T23:03:39.207657+00:00",
+    "mp3_path": "episodes/2026-12-24/pm/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-49b472b2-cbed-42b3-a027-f7369be9a54b.mp3",
+    "bytes": 6164708,
+    "duration_secs": 383,
+    "guid": "daily-ai-drop-2026-12-24-pm"
   }
 ]
