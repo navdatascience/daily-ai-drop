@@ -1558,5 +1558,15 @@
     "bytes": 6164708,
     "duration_secs": 383,
     "guid": "daily-ai-drop-2026-12-24-pm"
+  },
+  {
+    "title": "The Daily AI Drop - Morning Edition, December 25, 2026",
+    "description": "Two Christmas morning videos on cheap intelligence and costly autonomy: Tencent Hy4.1 Flash tested, and an AI handed five hundred real dollars to trade Bitcoin every five minutes.",
+    "pub_utc": "2026-12-25T11:01:48.725151+00:00",
+    "mp3_path": "episodes/2026-12-25/am/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-eba3a90a-c262-4c7a-bdeb-7a7f4d3e8cb7.mp3",
+    "bytes": 5353700,
+    "duration_secs": 333,
+    "guid": "daily-ai-drop-2026-12-25-am"
   }
 ]
