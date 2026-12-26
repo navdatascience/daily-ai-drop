@@ -1588,5 +1588,15 @@
   "bytes": 4501988,
   "duration_secs": 280,
   "guid": "daily-ai-drop-2026-12-26-am"
+ },
+ {
+  "title": "The Daily AI Drop - Evening Edition, December 26, 2026",
+  "description": "Six Saturday videos on limits and value: paid apps to cancel in 2027, deterministic code beating LLMs at games, a 27B model squeezed to 6GB, and Matthew Berman on Claude saying no, the two hundred dollar paperweight charge, and keeping AI working for hours.",
+  "pub_utc": "2026-12-26T23:02:35.534560+00:00",
+  "mp3_path": "episodes/2026-12-26/pm/episode.mp3",
+  "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-157ab45d-35bd-4d2d-91c7-2ce55eafb50d.mp3",
+  "bytes": 5762660,
+  "duration_secs": 358,
+  "guid": "daily-ai-drop-2026-12-26-pm"
  }
 ]
