@@ -1578,5 +1578,15 @@
   "bytes": 6595940,
   "duration_secs": 410,
   "guid": "daily-ai-drop-2026-12-25-pm"
+ },
+ {
+  "title": "The Daily AI Drop - Morning Edition, December 26, 2026",
+  "description": "One quiet overnight video on wasting less: Fahd Mirza tests a Qwen4 OpenCode adapter against the base model, counting output tokens and tool calls on the same tasks and hardware.",
+  "pub_utc": "2026-12-26T11:03:01.701587+00:00",
+  "mp3_path": "episodes/2026-12-26/am/episode.mp3",
+  "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-60ff8f5f-fad0-4e58-a75a-e200d4f5aa06.mp3",
+  "bytes": 4501988,
+  "duration_secs": 280,
+  "guid": "daily-ai-drop-2026-12-26-am"
  }
 ]
