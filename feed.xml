@@ -11,6 +11,15 @@
     <itunes:image href="https://navdatascience.github.io/daily-ai-drop/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>The Daily AI Drop - Evening Edition, December 27, 2026</title>
+      <description>Five Sunday videos on a practical 2027 agenda: Claude 3D Builds turning sentences into physical objects, deleting dead code safely, protecting family from AI voice-cloning scams, staying ahead in the job market, and a prompting masterclass from xQc.</description>
+      <pubDate>Sun, 27 Dec 2026 23:02:35 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-5f2ad823-a5a5-4f93-bb0c-c2fd1370051b.mp3" length="6579428" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-ai-drop-2026-12-27-pm</guid>
+      <itunes:duration>409</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>The Daily AI Drop - Morning Edition, December 27, 2026</title>
       <description>Three Sunday morning videos on leverage: Apple FLiTo generating 3D locally from one image, Matthew Berman on why prompts fail, and Mehul Mohan arguing AGI is coming.</description>
       <pubDate>Sun, 27 Dec 2026 11:01:51 +0000</pubDate>
@@ -899,15 +908,6 @@
       <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-f18046a0-c7f1-4a0c-8c22-e88c17be050e.mp3" length="2040421" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-ai-drop-2026-11-06-pm</guid>
       <itunes:duration>255</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>The Daily AI Drop - Morning Edition, November 6, 2026</title>
-      <description>A tiny model reprogrammed by editing its weights, whether you should still learn to code in 2026, and Pika turning images and sound into editable video.</description>
-      <pubDate>Fri, 06 Nov 2026 12:59:38 +0000</pubDate>
-      <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-6e3779cb-1150-42d6-8f93-3fe15d4609c7.mp3" length="2525413" type="audio/mpeg"/>
-      <guid isPermaLink="false">daily-ai-drop-2026-11-06-am</guid>
-      <itunes:duration>315</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
