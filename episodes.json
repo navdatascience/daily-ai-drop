@@ -1598,5 +1598,15 @@
   "bytes": 5762660,
   "duration_secs": 358,
   "guid": "daily-ai-drop-2026-12-26-pm"
+ },
+ {
+  "title": "The Daily AI Drop - Morning Edition, December 27, 2026",
+  "description": "Three Sunday morning videos on leverage: Apple FLiTo generating 3D locally from one image, Matthew Berman on why prompts fail, and Mehul Mohan arguing AGI is coming.",
+  "pub_utc": "2026-12-27T11:01:51.710476+00:00",
+  "mp3_path": "episodes/2026-12-27/am/episode.mp3",
+  "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-dbedd23d-0b7e-4dcf-95bd-1ab460fc340d.mp3",
+  "bytes": 5903972,
+  "duration_secs": 367,
+  "guid": "daily-ai-drop-2026-12-27-am"
  }
 ]
