@@ -1608,5 +1608,15 @@
   "bytes": 5903972,
   "duration_secs": 367,
   "guid": "daily-ai-drop-2026-12-27-am"
+ },
+ {
+  "title": "The Daily AI Drop - Evening Edition, December 27, 2026",
+  "description": "Five Sunday videos on a practical 2027 agenda: Claude 3D Builds turning sentences into physical objects, deleting dead code safely, protecting family from AI voice-cloning scams, staying ahead in the job market, and a prompting masterclass from xQc.",
+  "pub_utc": "2026-12-27T23:02:35.852540+00:00",
+  "mp3_path": "episodes/2026-12-27/pm/episode.mp3",
+  "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-5f2ad823-a5a5-4f93-bb0c-c2fd1370051b.mp3",
+  "bytes": 6579428,
+  "duration_secs": 409,
+  "guid": "daily-ai-drop-2026-12-27-pm"
  }
 ]
