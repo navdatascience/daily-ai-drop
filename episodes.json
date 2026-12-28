@@ -1628,5 +1628,15 @@
   "bytes": 4788452,
   "duration_secs": 297,
   "guid": "daily-ai-drop-2026-12-28-am"
+ },
+ {
+  "title": "The Daily AI Drop - Evening Edition, December 28, 2026",
+  "description": "Nine Monday videos on trust: Claude Code fingerprinting questions, an AI red team, AWS software factories, the best GitHub repos of 2026, AI fundamentals, a 95B model squeezed local, and the PM job in 2027.",
+  "pub_utc": "2026-12-28T23:13:07.436684+00:00",
+  "mp3_path": "episodes/2026-12-28/pm/episode.mp3",
+  "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-f3ab4a1f-bdeb-41a8-85ae-4a58b3d060a6.mp3",
+  "bytes": 5927780,
+  "duration_secs": 369,
+  "guid": "daily-ai-drop-2026-12-28-pm"
  }
 ]
