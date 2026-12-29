@@ -1648,5 +1648,15 @@
   "bytes": 5465060,
   "duration_secs": 340,
   "guid": "daily-ai-drop-2026-12-29-am"
+ },
+ {
+  "title": "The Daily AI Drop - Evening Edition, December 29, 2026",
+  "description": "Seven Tuesday videos on judgment: Sonnet 5.6 vs Opus 5.6, context engineering for agents, Claude Desktop scrutiny, local C4 docs with Litho, and marketing engineering.",
+  "pub_utc": "2026-12-29T23:02:34.656812+00:00",
+  "mp3_path": "episodes/2026-12-29/pm/episode.mp3",
+  "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-f9fb0cab-0ba2-45bc-9a82-e537221827af.mp3",
+  "bytes": 4675172,
+  "duration_secs": 290,
+  "guid": "daily-ai-drop-2026-12-29-pm"
  }
 ]
