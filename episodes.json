@@ -1668,5 +1668,15 @@
   "bytes": 4273892,
   "duration_secs": 265,
   "guid": "daily-ai-drop-2026-12-30-am"
+ },
+ {
+  "title": "The Daily AI Drop - Evening Edition, December 30, 2026",
+  "description": "Eight Wednesday videos on agents doing real work: an AI receptionist, LangBot, agent security, MiniCPM-o 5.5, a Claude Desktop update, transformer architecture, and standing out beyond a job title.",
+  "pub_utc": "2026-12-30T23:02:27.077498+00:00",
+  "mp3_path": "episodes/2026-12-30/pm/episode.mp3",
+  "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-922a60d6-337b-4bda-a0af-6b9090e8d312.mp3",
+  "bytes": 5471588,
+  "duration_secs": 340,
+  "guid": "daily-ai-drop-2026-12-30-pm"
  }
 ]
