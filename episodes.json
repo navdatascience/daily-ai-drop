@@ -1678,5 +1678,15 @@
   "bytes": 5471588,
   "duration_secs": 340,
   "guid": "daily-ai-drop-2026-12-30-pm"
+ },
+ {
+  "title": "The Daily AI Drop - Morning Edition, December 31, 2026",
+  "description": "Five overnight videos on specialization: NemoChonk 95B locally, twenty agents instead of one, a Slack coding agent, 2027 startup bets, and scaling with automations.",
+  "pub_utc": "2026-12-31T11:01:51.996237+00:00",
+  "mp3_path": "episodes/2026-12-31/am/episode.mp3",
+  "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-60d74fa0-52ee-4751-bb9c-12d250dc51a3.mp3",
+  "bytes": 4847972,
+  "duration_secs": 301,
+  "guid": "daily-ai-drop-2026-12-31-am"
  }
 ]
