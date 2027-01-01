@@ -1698,5 +1698,15 @@
     "bytes": 5340260,
     "duration_secs": 332,
     "guid": "daily-ai-drop-2026-12-31-pm"
+  },
+  {
+    "title": "The Daily AI Drop - Morning Edition, January 1, 2027",
+    "description": "One overnight video with big implications: Fahd Mirza tests Xing4.1-Flash, a 285B model presented as trained without Nvidia on domestic chips.",
+    "pub_utc": "2027-01-01T11:01:32.410320+00:00",
+    "mp3_path": "episodes/2027-01-01/am/episode.mp3",
+    "audio_url": "https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-a307c844-e8b4-4389-bf6e-c9def7b3b0fd.mp3",
+    "bytes": 5153252,
+    "duration_secs": 320,
+    "guid": "daily-ai-drop-2027-01-01-am"
   }
 ]
