@@ -11,6 +11,15 @@
     <itunes:image href="https://navdatascience.github.io/daily-ai-drop/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>The Daily AI Drop - Morning Edition, January 2, 2027</title>
+      <description>Four overnight videos on leverage: a 2.66 trillion open model from four people, two Grok 5 tests from Matthew Berman, and whether coding is still worth learning in 2027.</description>
+      <pubDate>Sat, 02 Jan 2027 11:01:55 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-987940c7-74f6-4a95-b59c-bbe846982f83.mp3" length="5544932" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-ai-drop-2027-01-02-am</guid>
+      <itunes:duration>345</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>The Daily AI Drop - Evening Edition, January 1, 2027</title>
       <description>Five New Year videos on production reality: Qwen Image 3.5 editing, production-ready agent design, ten open-source builder tools, the Umberfinch trust question, and DeepSeek speed on the same GPUs.</description>
       <pubDate>Fri, 01 Jan 2027 23:02:34 +0000</pubDate>
@@ -899,15 +908,6 @@
       <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-8b647d51-680c-4bc5-974d-dbfa70a5a787.mp3" length="3582949" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-ai-drop-2026-11-12-pm</guid>
       <itunes:duration>447</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>The Daily AI Drop - Morning Edition, November 12, 2026</title>
-      <description>Google claims Gemini 4 Carbon is immune to prompt injection, Gemini Decision 1 gets a hands-on test, Matthew Berman says let AI redesign your work, and Codex rebuilds a travel app in two weeks.</description>
-      <pubDate>Thu, 12 Nov 2026 12:59:20 +0000</pubDate>
-      <enclosure url="https://muse.ai/podcasts/media/1180242951829162/4c015424-5891-46ff-a366-0f9e546ae170/ep-ee3b781a-c366-409c-b6a3-4862719d7747.mp3" length="2602597" type="audio/mpeg"/>
-      <guid isPermaLink="false">daily-ai-drop-2026-11-12-am</guid>
-      <itunes:duration>325</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
